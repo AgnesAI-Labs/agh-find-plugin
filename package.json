@@ -1,0 +1,58 @@
+{
+  "name": "agh-find-plugin",
+  "version": "0.4.0",
+  "description": "Find community agent-harness plugins from inside the agent: live GitHub plugin-topic search ranked by stars, with a curated-list fallback and ready-to-run install commands.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "src",
+    "data",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "discovery",
+    "plugin-search",
+    "github-topic",
+    "agent-harness"
+  ],
+  "license": "MIT",
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ],
+        "metadata": {
+          "displayName": "Find plugin",
+          "summary": "Search GitHub for community agent-harness plugins and return install commands.",
+          "description": "Registers one read-only, open-world tool, find_agh_plugin, that searches the public GitHub `agh-plugin` topic ranked by stars, enriches matches with the curated bilingual catalogue descriptions, and returns ready-to-run agh plugins add commands. When GitHub is rate limited, unreachable or returns nothing it degrades to keyword matches from the curated catalogue (in-memory, then the bundled snapshot) and states which source was used. It reads and writes no host files.",
+          "locales": {
+            "en": {
+              "displayName": "Find plugin",
+              "summary": "Search GitHub for community agent-harness plugins and return install commands.",
+              "description": "Registers one read-only, open-world tool, find_agh_plugin, that searches the public GitHub `agh-plugin` topic ranked by stars, enriches matches with the curated bilingual catalogue descriptions, and returns ready-to-run agh plugins add commands. When GitHub is rate limited, unreachable or returns nothing it degrades to keyword matches from the curated catalogue (in-memory, then the bundled snapshot) and states which source was used. It reads and writes no host files."
+            },
+            "zh-CN": {
+              "displayName": "查找插件",
+              "summary": "在 GitHub 上搜索社区 agent harness 插件并给出安装命令。",
+              "description": "注册一个只读、开放世界的工具 find_agh_plugin：按星数排序搜索公开的 GitHub `agh-plugin` 主题，用精选双语目录中的描述补全匹配项，并返回可直接执行的 agh plugins add 安装命令。GitHub 限流、不可达或无结果时降级为精选目录（先内存、再随包快照）的关键词匹配，并在结果中说明数据来源。不读写任何宿主文件。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
