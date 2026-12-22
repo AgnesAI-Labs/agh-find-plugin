@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "agh-find-plugin",
+  "canonicalId": "npm:dsh-find-plugin@0.4.0",
+  "sourceDigest": "sha256:a0d898768e24efd2b91cd7c1f5852252a25774ad3e7eb4f735ce62186c7d47da",
+  "candidateDigest": "sha256:e6ebe88e38d6d9982ad974ccdab2d68e3e4f36fc9140ffb2bb89e5e47754b2d1"
+}
